@@ -1,0 +1,40 @@
+/* Mengatur font bawaan */
+body { 
+    font-family: 'Baloo 2', cursive; 
+}
+
+/* Animasi Background Awan Bergerak */
+.clouds {
+    position: absolute; 
+    top: 0; 
+    left: 0; 
+    width: 200%; 
+    height: 100%;
+    background: url('https://www.transparenttextures.com/patterns/cubes.png');
+    opacity: 0.1; 
+    animation: moveClouds 100s linear infinite; 
+    z-index: -1;
+}
+
+@keyframes moveClouds { 
+    from { transform: translateX(0); } 
+    to { transform: translateX(-50%); } 
+}
+
+/* MENGATUR TAMPILAN PETA SVG */
+#features path {
+    fill: #6f9c76; /* Warna hijau peta */
+    stroke: #ffffff; 
+    stroke-width: 0.8;
+    transition: fill 0.2s ease, stroke 0.2s ease;
+    cursor: pointer;
+    transform-origin: center center;
+}
+
+/* Efek Hover CSS murni pada Peta */
+#features path:hover {
+    fill: #FFD700 !important; /* Warna kuning emas */
+    stroke: #1e3a8a; /* Border biru tua saat dihover */
+    stroke-width: 2;
+    filter: drop-shadow(0px 8px 10px rgba(0,0,0,0.5));
+}

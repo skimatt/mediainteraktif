@@ -1,0 +1,5 @@
+# Source design files & repository metadata not needed in production
+aset.ai
+README.md
+.git
+.gitignore

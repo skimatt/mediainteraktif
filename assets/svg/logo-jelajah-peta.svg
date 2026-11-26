@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 116 116" fill="none">
+  <defs>
+    <linearGradient id="bgLogoBlue" x1="12" y1="8" x2="96" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0EA5E9" />
+      <stop offset="100%" stop-color="#0284C7" />
+    </linearGradient>
+  </defs>
+
+  
+  <rect x="10" y="16" width="88" height="88" rx="22" fill="#FACC15" />
+  
+  
+  <rect x="10" y="10" width="88" height="88" rx="22" fill="url(#bgLogoBlue)" />
+  
+  
+  <rect x="14" y="14" width="80" height="36" rx="18" fill="#FFFFFF" fill-opacity="0.16" />
+
+  
+  <path d="M32 45L45 40V72L32 77V45Z" fill="#FFFFFF" />
+  <path d="M47 40L61 45V77L47 72V40Z" fill="#E0F2FE" />
+  <path d="M63 45L76 40V72L63 77V45Z" fill="#FFFFFF" />
+
+  
+  <path d="M54 27C47.9249 27 43 31.9249 43 38C43 45.5 54 56 54 56C54 56 65 45.5 65 38C65 31.9249 60.0751 27 54 27ZM54 42C51.7909 42 50 40.2091 50 38C50 35.7909 51.7909 34 54 34C56.2091 34 58 35.7909 58 38C58 40.2091 56.2091 42 54 42Z" fill="#FFFFFF" />
+  
+  <circle cx="54" cy="38" r="4" fill="#0284C7" />
+
+  
+  <circle cx="91" cy="91" r="19" fill="#FFFFFF" />
+  <circle cx="91" cy="91" r="16" fill="#F43F5E" />
+  
+  
+  <circle cx="89.5" cy="89.5" r="5.5" stroke="#FFFFFF" stroke-width="2.5" />
+  <line x1="93.8" y1="93.8" x2="98" y2="98" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" />
+</svg>
